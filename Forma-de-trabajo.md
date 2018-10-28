@@ -1,8 +1,8 @@
 [Link a la documentación oficial (en inglés)](https://docs.microsoft.com/es-es/azure/devops/repos/git/gitquickstart?view=vsts&tabs=visual-studio)
 ***
 # Contenido
-1. [Creación de ramas](https://github.com/TPLUG/TPLUGNorte/wiki/Forma-de-trabajo/_edit#creaci%C3%B3n-de-ramas)
-2. [Sincronizando ramas al repositorio](https://github.com/TPLUG/TPLUGNorte/wiki/Forma-de-trabajo/_edit#sincronizando-ramas-al-repositorio)
+1. [Creación de ramas](https://github.com/TPLUG/TPLUGNorte/wiki/Forma-de-trabajo#creaci%C3%B3n-de-ramas)
+2. [Sincronizando ramas al repositorio](https://github.com/TPLUG/TPLUGNorte/wiki/Forma-de-trabajo#sincronizando-ramas-al-repositorio)
 
 
 ## Creación de ramas
