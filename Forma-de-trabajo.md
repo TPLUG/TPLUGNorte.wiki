@@ -11,15 +11,15 @@ Esto permite que cada uno se ramifique de master, que es la rama principal, y tr
 
 Paso 1) Estando ya conectados al repositorio desde Visual Studio, y teniendo la solución abierta, desplegamos donde dice "master" en la esquina inferior derecha. Seleccionamos **nueva rama.**
 
-![](https://github.com/TPLUG/TPLUGNorte/blob/master/wiki-1.jpeg)
+![](https://github.com/TPLUG/TPLUGNorte/blob/master/wiki/wiki-1.jpeg)
 
 Paso 2) Especificamos un nombre para la nueva rama. Se sugiere que usemos nuestros nombres o apellidos para que sea más claro. En el desplegable tiene que decir "master", es la rama de la cual queremos partir.
 
-![](https://github.com/TPLUG/TPLUGNorte/blob/master/wiki-2.jpeg)
+![](https://github.com/TPLUG/TPLUGNorte/blob/master/wiki/wiki-2.jpeg)
 
 Paso 3) Antes de empezar a trabajar, chequeamos que esté seleccionada la rama propia.
 
-![](https://github.com/TPLUG/TPLUGNorte/blob/master/wiki-3.jpeg)
+![](https://github.com/TPLUG/TPLUGNorte/blob/master/wiki/wiki-3.jpeg)
 
 ***
 
