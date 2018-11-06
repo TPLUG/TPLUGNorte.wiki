@@ -5,7 +5,7 @@
 
 ***
 ## Programación
-**Clases**: comienzan con mayúscula, están en singular. Si es más de una palabra se utiliza PascalCase. _EstaEsUnaClaseDeEjemplo_ , si la clase debe estar en mas de una capa se le agrega _"nombre de la capa", ejemplo: Obra_bll, Obra_en, Obra_mpp.
+**Clases**: comienzan con mayúscula, están en singular. Si es más de una palabra se utiliza PascalCase. _EstaEsUnaClaseDeEjemplo_ , si la clase debe estar en más de una capa se le agrega _"nombre de la capa", ejemplo: Obra_bll, Obra_en, Obra_mpp.
 
 **Constantes**: todo en mayúscula. Palabras separadas por guiones bajos. _ESTO_ES_UNA_CONSTANTE_
 
